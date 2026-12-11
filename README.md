@@ -2,7 +2,7 @@
 
 **Live portfolio: [shahzaibali0.github.io](https://shahzaibali0.github.io)**
 
-Unity game developer with 4+ years of experience building and shipping mobile games for Android and iOS. Most recently Senior Software Engineer at Games Hive (Lahore), where I designed game architecture for 3D simulation titles, built a custom Ads SDK, and published games to Google Play and the App Store.
+Unity game developer with 3+ years of experience building and shipping mobile games for Android and iOS. Most recently Senior Software Engineer at Games Hive (Lahore), where I designed game architecture for 3D simulation titles, built a custom Ads SDK, and published games to Google Play and the App Store.
 
 [LinkedIn](https://www.linkedin.com/in/shahzaib-ghulam-hussain-892954214/) · [Email](mailto:shahzaibali4412@gmail.com)
 

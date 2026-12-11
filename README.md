@@ -43,7 +43,6 @@ assets/css/style.css    Layout, colours, animations
 assets/js/main.js       Scroll progress, reveal-on-scroll, mobile menu, contact form
 assets/fonts/           Bowlby One + Sora
 assets/images/          Favicon, game covers, app icons
-assets/videos/          Hero gameplay video
 assets/documents/       CV (PDF)
 ```
 

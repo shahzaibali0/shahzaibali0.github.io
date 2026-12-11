@@ -28,7 +28,7 @@
 
   let scrollFrame = 0;
 
-  /** Updates the progress bar and the three original hero parallax layers. */
+  /** Updates the progress bar and the hero parallax layers. */
   function updateScroll() {
     scrollFrame = 0;
     const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
@@ -36,7 +36,6 @@
     const heroProgress = Math.min(1, window.scrollY / Math.max(window.innerHeight, 1));
     root.style.setProperty('--scroll-progress', String(progress));
     root.style.setProperty('--hero-copy-y', `${heroProgress * 42}px`);
-    root.style.setProperty('--hero-stage-y', `${heroProgress * -34}px`);
     root.style.setProperty('--hero-grid-y', `${heroProgress * 58}px`);
   }
 
@@ -78,9 +77,8 @@
     style.setProperty('--shine-y', '50%');
   }
 
-  root.querySelectorAll('.project-card, .hero-stage').forEach((element) => {
-    const strength = element.classList.contains('hero-stage') ? 5 : 8;
-    element.addEventListener('pointermove', (event) => applyTilt(event, strength), { passive: true });
+  root.querySelectorAll('.project-card').forEach((element) => {
+    element.addEventListener('pointermove', (event) => applyTilt(event, 8), { passive: true });
     element.addEventListener('pointerleave', clearTilt, { passive: true });
     element.addEventListener('pointercancel', clearTilt, { passive: true });
   });
@@ -130,14 +128,6 @@
 
   // Native navigation, controls and form actions continue normally.
   root.addEventListener('click', cyberPop, { passive: true });
-
-  // Explicitly retain muted inline playback when no framework hydrates the video.
-  root.querySelectorAll('video[autoplay]').forEach((video) => {
-    video.muted = true;
-    video.defaultMuted = true;
-    const playback = video.play();
-    if (playback) playback.catch(() => { /* Native controls remain available. */ });
-  });
 
   const form = root.querySelector('.contact-form');
   if (form) {
